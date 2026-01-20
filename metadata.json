@@ -1,0 +1,8 @@
+{
+  "name": "Copy of AgriNova AI: National Smart Agriculture & Sustainability System",
+  "description": "An AI-powered agricultural brain for multi-sensor field monitoring, risk prediction, and sustainability optimization, aligned with UN SDGs and IBM sustainability goals.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
